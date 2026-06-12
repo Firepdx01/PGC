@@ -1,0 +1,67 @@
+name: PGCVisibility
+version: 1.0.0
+main: firepdx.pgc.net.PGCVisibility
+api-version: '1.21'
+authors:
+  - FirePDX
+description: Rank based player visibility for PGC servers.
+softdepend:
+  - LuckPerms
+  - PlaceholderAPI
+  - TAB
+  - DeluxeChat
+commands:
+  pgc:
+    description: Manage PGC visibility ranks and settings.
+    usage: /pgc help
+    aliases:
+      - pgcvisibility
+permissions:
+  pgc.admin:
+    description: Full access to all PGC Visibility commands.
+    default: op
+  pgc.use:
+    description: Allows basic /pgc help and info.
+    default: true
+  pgc.rank.add:
+    description: Allows assigning PGC ranks.
+    default: op
+  pgc.rank.remove:
+    description: Allows removing PGC ranks.
+    default: op
+  pgc.reload:
+    description: Allows reloading PGC Visibility.
+    default: op
+  pgc.list:
+    description: Allows listing cached rank assignments.
+    default: op
+  pgc.gui:
+    description: Allows opening the management GUI.
+    default: op
+  pgc.debug:
+    description: Allows visibility debug checks.
+    default: op
+  pgc.visibility.bypass:
+    description: Lets a player see through PGC visibility restrictions.
+    default: op
+  pgc.alerts.creator:
+    description: Receives creator alert messages.
+    default: op
+  pgc.rank.youtuber:
+    description: Permission synced YouTuber rank.
+    default: false
+  pgc.rank.vip:
+    description: Permission synced VIP rank.
+    default: false
+  pgc.rank.mvp:
+    description: Permission synced MVP rank.
+    default: false
+  pgc.rank.staff:
+    description: Permission synced Staff rank.
+    default: false
+  pgc.rank.team:
+    description: Permission synced Team rank.
+    default: false
+  pgc.rank.admin:
+    description: Permission synced Admin rank.
+    default: false

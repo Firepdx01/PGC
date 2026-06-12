@@ -1,0 +1,137 @@
+settings:
+  default-rank: member
+  hide-join-messages: true
+  hide-quit-messages: true
+  join-protection: true
+  streamer-mode: false
+  hidden-creators-mode: false
+  tournament-mode: false
+  creator-alerts: true
+  debug-logs: false
+  auto-save:
+    enabled: true
+    interval-seconds: 300
+  refresh:
+    debounce-ticks: 1
+    world-support: true
+    teleport-protection: true
+  bypass:
+    staff-permission: pgc.staff
+    admin-permission: pgc.admin
+    visibility-permission: pgc.visibility.bypass
+  compatibility:
+    vanish-metadata: true
+    spectator-mode: false
+    tab: true
+    deluxechat: true
+    placeholderapi: true
+    luckperms: true
+
+storage:
+  type: sqlite
+  sqlite:
+    file: ranks.db
+  mysql:
+    host: localhost
+    port: 3306
+    database: pgc_visibility
+    username: root
+    password: ''
+    use-ssl: false
+    table: pgc_ranks
+
+rank-sync:
+  permission-sync:
+    enabled: true
+    override-stored-ranks: false
+
+ranks:
+  member:
+    display-name: Member
+    priority: 0
+    member: true
+    sees-all: false
+    permission: ''
+    aliases:
+      - default
+  youtuber:
+    display-name: YouTuber
+    priority: 50
+    member: false
+    sees-all: true
+    permission: pgc.rank.youtuber
+    aliases:
+      - yt
+      - creator
+  vip:
+    display-name: VIP
+    priority: 60
+    member: false
+    sees-all: true
+    permission: pgc.rank.vip
+    aliases: []
+  mvp:
+    display-name: MVP
+    priority: 70
+    member: false
+    sees-all: true
+    permission: pgc.rank.mvp
+    aliases: []
+  staff:
+    display-name: Staff
+    priority: 90
+    member: false
+    sees-all: true
+    permission: pgc.rank.staff
+    aliases:
+      - mod
+      - moderator
+  team:
+    display-name: Team
+    priority: 95
+    member: false
+    sees-all: true
+    permission: pgc.rank.team
+    aliases: []
+  admin:
+    display-name: Admin
+    priority: 100
+    member: false
+    sees-all: true
+    permission: pgc.rank.admin
+    aliases:
+      - owner
+
+visibility-rules:
+  member:
+    - member
+  youtuber:
+    - '*'
+  vip:
+    - '*'
+  mvp:
+    - '*'
+  staff:
+    - '*'
+  team:
+    - '*'
+  admin:
+    - '*'
+
+messages:
+  prefix: '&8[&bPGC&fVisibility&8] '
+  no-permission: '&cYou do not have permission to do that.'
+  player-required: '&cOnly players can use that command.'
+  unknown-rank: '&cUnknown rank: &f%rank%&c.'
+  unknown-player: '&cCould not resolve player: &f%player%&c.'
+  rank-added: '&a%player% is now &f%rank%&a. Visibility refreshed instantly.'
+  rank-removed: '&a%player% was returned to &fMember&a visibility.'
+  reloaded: '&aPGC Visibility reloaded.'
+  storage-error: '&cStorage is not ready. Check console for details.'
+  gui-title: '&bPGC Visibility'
+  rank-gui-title: '&bPGC Rank Manager'
+  visibility-gui-title: '&bPGC Visibility Manager'
+  join: '&e%player% joined the server.'
+  quit: '&e%player% left the server.'
+  creator-alert: '&dCreator alert: &f%player% &7is now visible as &d%rank%&7.'
+  debug-line: '&7%viewer% &f-> &7%target%&f: %result% &8(%viewer_rank% sees %target_rank%)'
