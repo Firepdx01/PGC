@@ -1,24 +1,6 @@
 # PGC Visibility
 
 PGC Visibility is a Paper/Bukkit plugin for Minecraft 1.21.1 that makes Members see only Members while YouTubers, VIPs, MVPs, Staff, Team, and Admins can see everyone.
-
-## Build
-
-Requirements:
-
-- JDK 21
-- Maven 3.9+
-
-```bash
-mvn clean package
-```
-
-The plugin jar will be created at:
-
-```text
-target/PGCVisibility-1.0.0.jar
-```
-
 ## Commands
 
 ```text
